@@ -1,0 +1,21 @@
+type: edu
+custom_name: Wanna Talk to the Internet?
+files:
+  - name: test/__init__.py
+    visible: true
+    learner_created: false
+  - name: test/tests.py
+    visible: true
+    learner_created: false
+  - name: scraper.py
+    visible: true
+    learner_created: false
+  - name: tests.py
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/145/stages/781/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 04 May 2026 15:01:38 UTC"
+record: 1

@@ -1,0 +1,14 @@
+type: hyperskill
+title: Web Scraper
+language: English
+summary: <p>You will create a function that takes a website address and a number of
+  webpages as input arguments and then goes all over the website saving every news
+  article on the page to a separate .txt file on your computer.</p>
+programming_language: Python
+programming_language_version: 3.10
+environment: unittest
+content:
+  - Web Scraper
+additional_files: [ ]
+mode: Study
+yaml_version: 5
